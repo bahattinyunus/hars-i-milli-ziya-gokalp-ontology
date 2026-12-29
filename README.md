@@ -4,9 +4,6 @@
 
 # 🖋️ Hars-i-Milli: Ziya Gökalp Ontolojisi ve Sistem Analizi
 
-> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
-> — **Bediüzzaman Said Nursî**
-
 **Hars-i-Milli**, Türk sosyolojisinin kurucu dehası **Ziya Gökalp**'in (1876-1924) düşünce sistemini; ontolojik, epistemolojik ve teleolojik açılardan dijital bir ağ yapısında (Semantic Network) yeniden inşa etmeyi amaçlayan kapsamlı bir dokümantasyon projesidir.
 
 Bu repo, Gökalp’in "millet" kavramını biyolojik bir rastlantıdan çıkarıp, kolektif bir bilinç ve kültürel bir "oluş" (*becoming*) süreci olarak nasıl kurguladığını teknik ve felsefi bir dille analiz eder.
